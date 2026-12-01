@@ -1,303 +1,303 @@
 {
-  "ts_utc": "2026-12-01T21:57:46Z",
+  "ts_utc": "2026-12-01T23:45:32Z",
   "hl_main": {
     "BTC": {
-      "mark": 60364.0,
-      "orc": 60387.0,
-      "gap_bps": -3.81,
-      "prem_bps": -4.47,
-      "fund_yr": 8.26,
-      "oi_m": 2129.73,
-      "vol_m": 4821.21,
+      "mark": 59525.0,
+      "orc": 59558.0,
+      "gap_bps": -5.54,
+      "prem_bps": -4.38,
+      "fund_yr": -3.89,
+      "oi_m": 2108.15,
+      "vol_m": 4557.89,
       "spr_bps": 0.17,
-      "bid5": 82194,
-      "ask5": 1961245,
-      "bid10": 363532,
-      "ask10": 2852464
+      "bid5": 1554120,
+      "ask5": 68443,
+      "bid10": 2236650,
+      "ask10": 910034
     },
     "ETH": {
-      "mark": 1678.9,
-      "orc": 1679.72,
-      "gap_bps": -4.88,
-      "prem_bps": -4.88,
-      "fund_yr": 1.93,
-      "oi_m": 1050.88,
-      "vol_m": 954.58,
+      "mark": 1659.95,
+      "orc": 1660.98,
+      "gap_bps": -6.2,
+      "prem_bps": -5.3,
+      "fund_yr": -4.61,
+      "oi_m": 1028.48,
+      "vol_m": 957.87,
       "spr_bps": 0.6,
-      "bid5": 1069433,
-      "ask5": 1629048,
-      "bid10": 4079308,
-      "ask10": 5623550
+      "bid5": 2356015,
+      "ask5": 1606624,
+      "bid10": 5682731,
+      "ask10": 5338510
     },
     "SOL": {
-      "mark": 73.175,
-      "orc": 73.215,
-      "gap_bps": -5.46,
-      "prem_bps": -5.46,
-      "fund_yr": 6.84,
-      "oi_m": 289.91,
-      "vol_m": 133.61,
+      "mark": 72.487,
+      "orc": 72.525,
+      "gap_bps": -5.24,
+      "prem_bps": -3.02,
+      "fund_yr": -1.69,
+      "oi_m": 284.04,
+      "vol_m": 119.42,
       "spr_bps": 0.14,
-      "bid5": 38093,
-      "ask5": 78914,
-      "bid10": 65887,
-      "ask10": 151475
+      "bid5": 60159,
+      "ask5": 49758,
+      "bid10": 137998,
+      "ask10": 215403
     },
     "HYPE": {
-      "mark": 68.148,
-      "orc": 68.1458,
-      "gap_bps": 0.32,
-      "prem_bps": -2.03,
+      "mark": 67.536,
+      "orc": 67.5345,
+      "gap_bps": 0.22,
+      "prem_bps": 1.47,
       "fund_yr": 10.95,
-      "oi_m": 1303.23,
-      "vol_m": 514.34,
-      "spr_bps": 0.15,
-      "bid5": 5133,
-      "ask5": 19440,
-      "bid10": 7566,
-      "ask10": 149853
+      "oi_m": 1290.75,
+      "vol_m": 480.05,
+      "spr_bps": 0.44,
+      "bid5": 15191,
+      "ask5": 5682,
+      "bid10": 38835,
+      "ask10": 15347
     },
     "PAXG": {
-      "mark": 3600.7,
-      "orc": 3602.948,
-      "gap_bps": -6.24,
-      "prem_bps": -4.47,
-      "fund_yr": -1.32,
-      "oi_m": 18.3,
-      "vol_m": 2.56,
+      "mark": 3591.9,
+      "orc": 3594.173,
+      "gap_bps": -6.32,
+      "prem_bps": -6.55,
+      "fund_yr": -2.09,
+      "oi_m": 18.25,
+      "vol_m": 2.54,
       "spr_bps": 0.28,
-      "bid5": 5008,
-      "ask5": 5377,
-      "bid10": 44556,
-      "ask10": 17811
+      "bid5": 23299,
+      "ask5": 9504,
+      "bid10": 84120,
+      "ask10": 73659
     }
   },
   "hl_xyz": {
     "xyz:GOLD": {
-      "mark": 3607.1,
-      "orc": 3606.7,
-      "gap_bps": 1.11,
-      "prem_bps": 0.97,
+      "mark": 3598.2,
+      "orc": 3597.4,
+      "gap_bps": 2.22,
+      "prem_bps": 5.42,
       "fund_yr": 5.48,
-      "oi_m": 268.98,
-      "vol_m": 80.88,
+      "oi_m": 256.83,
+      "vol_m": 94.77,
       "spr_bps": 0.28,
-      "bid5": 271529,
-      "ask5": 100053,
-      "bid10": 497179,
-      "ask10": 371490
+      "bid5": 175301,
+      "ask5": 401445,
+      "bid10": 944550,
+      "ask10": 782761
     },
     "xyz:SILVER": {
-      "mark": 43.198,
-      "orc": 43.159,
-      "gap_bps": 9.04,
-      "prem_bps": 9.01,
-      "fund_yr": 19.95,
-      "oi_m": 143.86,
-      "vol_m": 105.09,
-      "spr_bps": 0.23,
-      "bid5": 25827,
-      "ask5": 256379,
-      "bid10": 130253,
-      "ask10": 302108
+      "mark": 43.015,
+      "orc": 42.995,
+      "gap_bps": 4.65,
+      "prem_bps": 7.06,
+      "fund_yr": 12.33,
+      "oi_m": 142.33,
+      "vol_m": 105.98,
+      "spr_bps": 1.16,
+      "bid5": 127327,
+      "ask5": 27104,
+      "bid10": 392038,
+      "ask10": 237784
     },
     "xyz:CL": {
-      "mark": 86.301,
-      "orc": 86.33,
-      "gap_bps": -3.36,
-      "prem_bps": -3.13,
-      "fund_yr": 1.65,
-      "oi_m": 129.04,
-      "vol_m": 96.04,
-      "spr_bps": 0.58,
-      "bid5": 88255,
-      "ask5": 29470,
-      "bid10": 117669,
-      "ask10": 50567
+      "mark": 86.146,
+      "orc": 86.17,
+      "gap_bps": -2.79,
+      "prem_bps": -3.66,
+      "fund_yr": 4.39,
+      "oi_m": 128.64,
+      "vol_m": 94.66,
+      "spr_bps": 0.12,
+      "bid5": 21489,
+      "ask5": 10777,
+      "bid10": 81746,
+      "ask10": 37583
     },
     "xyz:BRENTOIL": {
-      "mark": 94.621,
-      "orc": 94.655,
-      "gap_bps": -3.59,
-      "prem_bps": -5.1,
-      "fund_yr": -4.49,
-      "oi_m": 118.33,
-      "vol_m": 45.58,
-      "spr_bps": 0.11,
-      "bid5": 5153,
-      "ask5": 20408,
-      "bid10": 32182,
-      "ask10": 71891
+      "mark": 94.47,
+      "orc": 94.469,
+      "gap_bps": 0.11,
+      "prem_bps": 0.82,
+      "fund_yr": 5.48,
+      "oi_m": 118.29,
+      "vol_m": 45.33,
+      "spr_bps": 0.42,
+      "bid5": 26201,
+      "ask5": 21229,
+      "bid10": 40824,
+      "ask10": 38736
     },
     "xyz:SP500": {
-      "mark": 7404.0,
-      "orc": 7406.3,
-      "gap_bps": -3.11,
-      "prem_bps": -3.85,
-      "fund_yr": -0.35,
-      "oi_m": 470.85,
-      "vol_m": 460.8,
-      "spr_bps": 0.14,
-      "bid5": 306356,
-      "ask5": 328675,
-      "bid10": 964431,
-      "ask10": 1525103
+      "mark": 7392.2,
+      "orc": 7394.9,
+      "gap_bps": -3.65,
+      "prem_bps": -3.18,
+      "fund_yr": -4.9,
+      "oi_m": 489.79,
+      "vol_m": 475.27,
+      "spr_bps": 0.41,
+      "bid5": 131450,
+      "ask5": 343553,
+      "bid10": 479618,
+      "ask10": 1547436
     },
     "xyz:XYZ100": {
-      "mark": 27490.0,
-      "orc": 27500.0,
-      "gap_bps": -3.64,
-      "prem_bps": -3.82,
-      "fund_yr": -0.76,
-      "oi_m": 324.64,
-      "vol_m": 417.11,
+      "mark": 27430.0,
+      "orc": 27441.0,
+      "gap_bps": -4.01,
+      "prem_bps": -3.1,
+      "fund_yr": -5.17,
+      "oi_m": 329.14,
+      "vol_m": 406.69,
       "spr_bps": 0.36,
-      "bid5": 700757,
-      "ask5": 839658,
-      "bid10": 2753315,
-      "ask10": 2722805
+      "bid5": 681516,
+      "ask5": 1279153,
+      "bid10": 2106741,
+      "ask10": 3568523
     },
     "xyz:NVDA": {
-      "mark": 156.53,
-      "orc": 156.63,
-      "gap_bps": -6.38,
-      "prem_bps": -7.02,
-      "fund_yr": -19.35,
-      "oi_m": 376.68,
-      "vol_m": 295.87,
+      "mark": 155.86,
+      "orc": 155.97,
+      "gap_bps": -7.05,
+      "prem_bps": -3.53,
+      "fund_yr": -22.9,
+      "oi_m": 371.95,
+      "vol_m": 302.75,
       "spr_bps": 0.64,
-      "bid5": 321312,
-      "ask5": 329114,
-      "bid10": 727895,
-      "ask10": 602597
+      "bid5": 101534,
+      "ask5": 291188,
+      "bid10": 454069,
+      "ask10": 882835
     },
     "xyz:TSLA": {
-      "mark": 423.15,
-      "orc": 423.16,
-      "gap_bps": -0.24,
-      "prem_bps": -0.85,
+      "mark": 421.99,
+      "orc": 422.04,
+      "gap_bps": -1.18,
+      "prem_bps": -2.93,
       "fund_yr": 5.48,
-      "oi_m": 59.42,
-      "vol_m": 34.74,
-      "spr_bps": 0.24,
-      "bid5": 22596,
-      "ask5": 8373,
-      "bid10": 84091,
-      "ask10": 36705
+      "oi_m": 58.28,
+      "vol_m": 34.97,
+      "spr_bps": 0.47,
+      "bid5": 9523,
+      "ask5": 41491,
+      "bid10": 42426,
+      "ask10": 74657
     },
     "xyz:GOOGL": {
-      "mark": 298.32,
-      "orc": 298.24,
-      "gap_bps": 2.68,
-      "prem_bps": 2.51,
+      "mark": 296.91,
+      "orc": 296.85,
+      "gap_bps": 2.02,
+      "prem_bps": 9.33,
       "fund_yr": 5.48,
-      "oi_m": 251.98,
-      "vol_m": 103.92,
+      "oi_m": 249.53,
+      "vol_m": 100.42,
       "spr_bps": 0.34,
-      "bid5": 81875,
-      "ask5": 137812,
-      "bid10": 164316,
-      "ask10": 179585
+      "bid5": 84164,
+      "ask5": 11299,
+      "bid10": 138497,
+      "ask10": 168150
     },
     "xyz:AAPL": {
-      "mark": 351.18,
-      "orc": 351.33,
-      "gap_bps": -4.27,
-      "prem_bps": -4.33,
-      "fund_yr": -4.89,
-      "oi_m": 116.29,
-      "vol_m": 19.0,
-      "spr_bps": 0.57,
-      "bid5": 18097,
-      "ask5": 20020,
-      "bid10": 71711,
-      "ask10": 89435
+      "mark": 351.74,
+      "orc": 352.04,
+      "gap_bps": -8.52,
+      "prem_bps": -9.05,
+      "fund_yr": -26.89,
+      "oi_m": 117.21,
+      "vol_m": 18.94,
+      "spr_bps": 0.85,
+      "bid5": 43829,
+      "ask5": 27016,
+      "bid10": 206041,
+      "ask10": 57390
     },
     "xyz:MU": {
-      "mark": 725.58,
-      "orc": 725.58,
-      "gap_bps": 0.0,
-      "prem_bps": -3.62,
+      "mark": 718.1,
+      "orc": 717.78,
+      "gap_bps": 4.46,
+      "prem_bps": 10.89,
       "fund_yr": 5.48,
-      "oi_m": 172.59,
-      "vol_m": 118.3,
-      "spr_bps": 0.41,
-      "bid5": 4289,
-      "ask5": 16520,
-      "bid10": 23152,
-      "ask10": 137978
+      "oi_m": 165.69,
+      "vol_m": 131.31,
+      "spr_bps": 0.14,
+      "bid5": 16384,
+      "ask5": 19991,
+      "bid10": 32990,
+      "ask10": 59103
     },
     "xyz:SOXL": {
-      "mark": 44.74,
-      "orc": 44.74,
+      "mark": 43.755,
+      "orc": 43.755,
       "gap_bps": 0.0,
-      "prem_bps": -7.09,
+      "prem_bps": 8.99,
       "fund_yr": 5.48,
-      "oi_m": 42.77,
-      "vol_m": 258.71,
-      "spr_bps": 0.89,
-      "bid5": 33861,
-      "ask5": 16075,
-      "bid10": 80718,
-      "ask10": 26042
+      "oi_m": 42.18,
+      "vol_m": 264.87,
+      "spr_bps": 1.83,
+      "bid5": 10865,
+      "ask5": 13576,
+      "bid10": 39480,
+      "ask10": 36783
     },
     "xyz:SKHX": {
-      "mark": 967.35,
-      "orc": 971.34,
-      "gap_bps": -41.08,
-      "prem_bps": -43.61,
-      "fund_yr": -136.46,
-      "oi_m": 192.97,
-      "vol_m": 475.46,
-      "spr_bps": 0.83,
-      "bid5": 18891,
-      "ask5": 7776,
-      "bid10": 34115,
-      "ask10": 66556
+      "mark": 968.29,
+      "orc": 967.59,
+      "gap_bps": 7.23,
+      "prem_bps": 13.74,
+      "fund_yr": 242.85,
+      "oi_m": 199.72,
+      "vol_m": 476.83,
+      "spr_bps": 0.72,
+      "bid5": 20872,
+      "ask5": 26698,
+      "bid10": 39980,
+      "ask10": 84516
     },
     "xyz:SPCX": {
-      "mark": 136.92,
-      "orc": 136.95,
-      "gap_bps": -2.19,
-      "prem_bps": -3.02,
-      "fund_yr": 1.09,
-      "oi_m": 126.42,
-      "vol_m": 51.96,
+      "mark": 136.28,
+      "orc": 136.32,
+      "gap_bps": -2.93,
+      "prem_bps": -6.24,
+      "fund_yr": -2.94,
+      "oi_m": 124.5,
+      "vol_m": 56.0,
       "spr_bps": 0.73,
-      "bid5": 449267,
-      "ask5": 215123,
-      "bid10": 961737,
-      "ask10": 781817
+      "bid5": 138140,
+      "ask5": 272993,
+      "bid10": 782979,
+      "ask10": 949913
     },
     "xyz:ANT": {
-      "mark": 110.14,
-      "orc": 110.22,
-      "gap_bps": -7.26,
-      "prem_bps": -11.95,
-      "fund_yr": -22.23,
-      "oi_m": 418.18,
-      "vol_m": 601.38,
-      "spr_bps": 0.91,
-      "bid5": 287492,
-      "ask5": 154088,
-      "bid10": 614361,
-      "ask10": 388188
+      "mark": 109.0,
+      "orc": 109.1,
+      "gap_bps": -9.17,
+      "prem_bps": -9.26,
+      "fund_yr": -49.15,
+      "oi_m": 419.83,
+      "vol_m": 607.42,
+      "spr_bps": 1.84,
+      "bid5": 279385,
+      "ask5": 89580,
+      "bid10": 499437,
+      "ask10": 370595
     }
   },
   "polymarket_top": [
     {
       "slug": "fed-decision-in-december-20260729232808632",
       "title": "Fed Decision in December?",
-      "v24_k": 6372.2,
-      "liq_k": 5378.1,
+      "v24_k": 6431.2,
+      "liq_k": 5681.7,
       "top": [
         {
           "q": "25 bps increase",
-          "p": 0.9395
+          "p": 0.9425
         },
         {
           "q": "50+ bps increase",
-          "p": 0.0475
+          "p": 0.0455
         },
         {
           "q": "No change",
@@ -316,7 +316,7 @@
     {
       "slug": "nba-nop-sac-2026-11-30",
       "title": "Pelicans vs. Kings",
-      "v24_k": 2869.6,
+      "v24_k": 2803.2,
       "liq_k": 0.0,
       "top": [
         {
@@ -342,10 +342,38 @@
       ]
     },
     {
+      "slug": "next-french-presidential-election",
+      "title": "Next French Presidential Election",
+      "v24_k": 1722.4,
+      "liq_k": 27283.0,
+      "top": [
+        {
+          "q": "Marine Le Pen",
+          "p": 0.4545
+        },
+        {
+          "q": "David Lisnard",
+          "p": 0.268
+        },
+        {
+          "q": "Jean-Luc Mélenchon",
+          "p": 0.145
+        },
+        {
+          "q": "François Hollande",
+          "p": 0.0475
+        },
+        {
+          "q": "Édouard Philippe",
+          "p": 0.0365
+        }
+      ]
+    },
+    {
       "slug": "nba-bos-dal-2026-11-30",
       "title": "Celtics vs. Mavericks",
-      "v24_k": 1716.9,
-      "liq_k": 89.1,
+      "v24_k": 1619.3,
+      "liq_k": 51.9,
       "top": [
         {
           "q": "Celtics vs. Mavericks",
@@ -370,38 +398,38 @@
       ]
     },
     {
-      "slug": "next-french-presidential-election",
-      "title": "Next French Presidential Election",
-      "v24_k": 1386.0,
-      "liq_k": 26515.8,
+      "slug": "nba-ind-cle-2026-12-01",
+      "title": "Pacers vs. Cavaliers",
+      "v24_k": 1514.0,
+      "liq_k": 7258.7,
       "top": [
         {
-          "q": "Marine Le Pen",
-          "p": 0.4545
+          "q": "O/U 204.5",
+          "p": 0.953
         },
         {
-          "q": "David Lisnard",
-          "p": 0.2685
+          "q": "O/U 206.5",
+          "p": 0.942
         },
         {
-          "q": "Jean-Luc Mélenchon",
-          "p": 0.145
+          "q": "O/U 208.5",
+          "p": 0.936
         },
         {
-          "q": "François Hollande",
-          "p": 0.0425
+          "q": "O/U 210.5",
+          "p": 0.92
         },
         {
-          "q": "Édouard Philippe",
-          "p": 0.0365
+          "q": "1Q O/U 46.5",
+          "p": 0.92
         }
       ]
     },
     {
       "slug": "what-price-will-bitcoin-hit-before-2027",
       "title": "What price will Bitcoin hit in 2026?",
-      "v24_k": 1252.5,
-      "liq_k": 3565.7,
+      "v24_k": 1103.9,
+      "liq_k": 4255.7,
       "top": [
         {
           "q": "↓ 60,000",
@@ -428,24 +456,24 @@
     {
       "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
       "title": "Prime Minister of Israel after the next election?",
-      "v24_k": 1074.4,
-      "liq_k": 4446.5,
+      "v24_k": 1074.8,
+      "liq_k": 4492.3,
       "top": [
         {
           "q": "Gadi Eizenkot",
-          "p": 0.921
+          "p": 0.927
         },
         {
           "q": "Benjamin Netanyahu",
-          "p": 0.0585
+          "p": 0.0645
         },
         {
           "q": "Avigdor Lieberman",
-          "p": 0.007
+          "p": 0.0045
         },
         {
           "q": "Naftali Bennett",
-          "p": 0.0025
+          "p": 0.003
         },
         {
           "q": "Yair Lapid",
@@ -454,106 +482,38 @@
       ]
     },
     {
-      "slug": "dfb-bay-ber-2026-12-01",
-      "title": "FC Bayern München vs. Hertha BSC",
-      "v24_k": 657.8,
-      "liq_k": 1273.4,
-      "top": [
-        {
-          "q": "FC Bayern München",
-          "p": 0.9995
-        },
-        {
-          "q": "Draw (FC Bayern München vs. Hertha BSC)",
-          "p": 0.0005
-        },
-        {
-          "q": "Hertha BSC",
-          "p": 0.0005
-        }
-      ]
-    },
-    {
-      "slug": "epl-cov-ips-2026-12-01",
-      "title": "Coventry City FC vs. Ipswich Town FC",
-      "v24_k": 648.0,
-      "liq_k": 448.2,
-      "top": [
-        {
-          "q": "Coventry City FC",
-          "p": 0.9995
-        },
-        {
-          "q": "Draw (Coventry City FC vs. Ipswich Town FC)",
-          "p": 0.0005
-        },
-        {
-          "q": "Ipswich Town FC",
-          "p": 0.0005
-        }
-      ]
-    },
-    {
-      "slug": "epl-cov-ips-2026-12-01-more-markets",
-      "title": "Coventry City FC vs. Ipswich Town FC - More Markets",
-      "v24_k": 635.5,
-      "liq_k": 1589.7,
-      "top": [
-        {
-          "q": "O/U 0.5",
-          "p": 0.9995
-        },
-        {
-          "q": "O/U 1.5",
-          "p": 0.9995
-        },
-        {
-          "q": "1st Half O/U 0.5",
-          "p": 0.9995
-        },
-        {
-          "q": "Coventry City FC O/U 0.5",
-          "p": 0.9995
-        },
-        {
-          "q": "Coventry City FC O/U 1.5",
-          "p": 0.9995
-        }
-      ]
-    },
-    {
       "slug": "nba-atl-mia-2026-12-01",
       "title": "Hawks vs. Heat",
-      "v24_k": 608.9,
-      "liq_k": 3062.3,
+      "v24_k": 927.9,
+      "liq_k": 6065.8,
       "top": [
         {
           "q": "O/U 211.5",
-          "p": 0.915
+          "p": 0.92
         },
         {
           "q": "1Q O/U 49.5",
-          "p": 0.915
+          "p": 0.92
         },
         {
           "q": "1H O/U 105.5",
-          "p": 0.905
+          "p": 0.915
         },
         {
           "q": "O/U 213.5",
-          "p": 0.895
+          "p": 0.9
         },
         {
           "q": "O/U 215.5",
-          "p": 0.875
+          "p": 0.885
         }
       ]
     },
     {
       "slug": "next-senate-majority-leader-485",
       "title": "Next Senate Majority Leader?",
-      "v24_k": 601.1,
-      "liq_k": 630.7,
+      "v24_k": 593.5,
+      "liq_k": 647.6,
       "top": [
         {
           "q": "Chuck Schumer",
@@ -561,7 +521,7 @@
         },
         {
           "q": "Chris Van Hollen",
-          "p": 0.003
+          "p": 0.004
         },
         {
           "q": "Brian Schatz",
@@ -578,70 +538,18 @@
       ]
     },
     {
-      "slug": "dfb-bay-ber-2026-12-01-more-markets",
-      "title": "FC Bayern München vs. Hertha BSC - More Markets",
-      "v24_k": 590.7,
-      "liq_k": 2936.7,
-      "top": [
-        {
-          "q": "Team to Advance",
-          "p": 0.9995
-        },
-        {
-          "q": "FC Bayern München (-1.5)",
-          "p": 0.9995
-        },
-        {
-          "q": "FC Bayern München (-2.5)",
-          "p": 0.9995
-        },
-        {
-          "q": "FC Bayern München (-3.5)",
-          "p": 0.9995
-        },
-        {
-          "q": "FC Bayern München (-4.5)",
-          "p": 0.9995
-        }
-      ]
-    },
-    {
-      "slug": "atp-aboian-alve-2026-12-01",
-      "title": "Bogota 2: Valerio Aboian vs Mateus Cardoso Alves",
-      "v24_k": 520.7,
-      "liq_k": 4.0,
-      "top": [
-        {
-          "q": "Bogota 2: Valerio Aboian vs Mateus Cardoso Alves",
-          "p": 1.0
-        },
-        {
-          "q": "Bogota 2: Valerio Aboian vs Mateus Cardoso Alves Set 1 Winner",
-          "p": 0.9995
-        },
-        {
-          "q": "Bogota 2: Valerio Aboian vs Mateus Cardoso Alves Total Sets: O/U",
-          "p": 0.625
-        },
-        {
-          "q": "Bogota 2: Valerio Aboian vs Mateus Cardoso Alves Match O/U 21.5",
-          "p": 0.625
-        },
-        {
-          "q": "Bogota 2: Valerio Aboian vs Mateus Cardoso Alves Match O/U 22.5",
-          "p": 0.625
-        }
-      ]
-    },
-    {
       "slug": "time-person-of-the-year-2026",
       "title": "TIME Person of the Year 2026",
-      "v24_k": 490.0,
-      "liq_k": 1343.3,
+      "v24_k": 504.2,
+      "liq_k": 1472.5,
       "top": [
         {
+          "q": "Dolly Parton",
+          "p": 0.5
+        },
+        {
           "q": "James Talarico",
-          "p": 0.2835
+          "p": 0.2765
         },
         {
           "q": "Abdul El-Sayed",
@@ -652,20 +560,44 @@
           "p": 0.195
         },
         {
-          "q": "Keisha Lance Bottoms",
-          "p": 0.19
-        },
-        {
           "q": "Zohran Mamdani",
           "p": 0.185
         }
       ]
     },
     {
+      "slug": "time-person-of-the-year-2026-which-theme",
+      "title": "TIME Person of the Year 2026: Which theme?",
+      "v24_k": 477.0,
+      "liq_k": 617.5,
+      "top": [
+        {
+          "q": "Democrats / Midterms",
+          "p": 0.375
+        },
+        {
+          "q": "Iran / Middle East",
+          "p": 0.1895
+        },
+        {
+          "q": "Tech / AI / Space",
+          "p": 0.14
+        },
+        {
+          "q": "Protest / Activism",
+          "p": 0.085
+        },
+        {
+          "q": "Trump / Republicans",
+          "p": 0.055
+        }
+      ]
+    },
+    {
       "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
       "title": "Israel x Iran ceasefire continues through...?",
-      "v24_k": 459.0,
-      "liq_k": 592.7,
+      "v24_k": 461.4,
+      "liq_k": 571.0,
       "top": [
         {
           "q": "July 18",
@@ -690,66 +622,30 @@
       ]
     },
     {
-      "slug": "nba-ind-cle-2026-12-01",
-      "title": "Pacers vs. Cavaliers",
-      "v24_k": 436.7,
-      "liq_k": 3816.6,
+      "slug": "itc-int-gen-2026-12-01",
+      "title": "FC Internazionale Milano vs. Genoa CFC",
+      "v24_k": 433.6,
+      "liq_k": 487.4,
       "top": [
         {
-          "q": "O/U 204.5",
-          "p": 0.971
+          "q": "FC Internazionale Milano",
+          "p": 0.9995
         },
         {
-          "q": "O/U 206.5",
-          "p": 0.966
+          "q": "Draw (FC Internazionale Milano vs. Genoa CFC)",
+          "p": 0.0005
         },
         {
-          "q": "O/U 208.5",
-          "p": 0.9565
-        },
-        {
-          "q": "O/U 210.5",
-          "p": 0.95
-        },
-        {
-          "q": "O/U 212.5",
-          "p": 0.935
-        }
-      ]
-    },
-    {
-      "slug": "time-person-of-the-year-2026-which-theme",
-      "title": "TIME Person of the Year 2026: Which theme?",
-      "v24_k": 428.8,
-      "liq_k": 613.3,
-      "top": [
-        {
-          "q": "Democrats / Midterms",
-          "p": 0.385
-        },
-        {
-          "q": "Iran / Middle East",
-          "p": 0.1915
-        },
-        {
-          "q": "Tech / AI / Space",
-          "p": 0.125
-        },
-        {
-          "q": "Protest / Activism",
-          "p": 0.085
-        },
-        {
-          "q": "Other World Leaders",
-          "p": 0.065
+          "q": "Genoa CFC",
+          "p": 0.0005
         }
       ]
     },
     {
       "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026",
       "title": "What price will Bitcoin hit November 30-December 6?",
-      "v24_k": 423.0,
-      "liq_k": 580.9,
+      "v24_k": 413.5,
+      "liq_k": 911.3,
       "top": [
         {
           "q": "↓ 58,000",
@@ -761,23 +657,211 @@
         },
         {
           "q": "↓ 60,000",
-          "p": 0.875
-        },
-        {
-          "q": "↑ 62,000",
-          "p": 0.615
+          "p": 1.0
         },
         {
           "q": "↓ 58,000",
-          "p": 0.44
+          "p": 0.605
+        },
+        {
+          "q": "↑ 62,000",
+          "p": 0.455
+        }
+      ]
+    },
+    {
+      "slug": "nba-nyk-chi-2026-12-01",
+      "title": "Knicks vs. Bulls",
+      "v24_k": 403.9,
+      "liq_k": 5418.0,
+      "top": [
+        {
+          "q": "O/U 197.5",
+          "p": 0.925
+        },
+        {
+          "q": "1Q O/U 45.5",
+          "p": 0.925
+        },
+        {
+          "q": "1H O/U 97.5",
+          "p": 0.915
+        },
+        {
+          "q": "O/U 199.5",
+          "p": 0.89
+        },
+        {
+          "q": "O/U 201.5",
+          "p": 0.875
+        }
+      ]
+    },
+    {
+      "slug": "h100-average-rental-price-in-december-2026",
+      "title": "H100 average rental price in December 2026?",
+      "v24_k": 391.4,
+      "liq_k": 309.6,
+      "top": [
+        {
+          "q": "Above $2.40",
+          "p": 0.9655
+        },
+        {
+          "q": "Above $2.50",
+          "p": 0.9445
+        },
+        {
+          "q": "Above $2.60",
+          "p": 0.915
+        },
+        {
+          "q": "Above $2.70",
+          "p": 0.865
+        },
+        {
+          "q": "Above $2.80",
+          "p": 0.755
+        }
+      ]
+    },
+    {
+      "slug": "highest-grossing-movie-in-2026",
+      "title": "Highest grossing movie in 2026?",
+      "v24_k": 360.7,
+      "liq_k": 3523.4,
+      "top": [
+        {
+          "q": "Spider-Man: Brand New Day",
+          "p": 0.82
+        },
+        {
+          "q": "Avengers: Doomsday",
+          "p": 0.181
+        },
+        {
+          "q": "Wicked: For Good",
+          "p": 0.0005
+        },
+        {
+          "q": "Wuthering Heights",
+          "p": 0.0005
+        },
+        {
+          "q": "Scream 7",
+          "p": 0.0005
+        }
+      ]
+    },
+    {
+      "slug": "bitcoin-above-on-december-2-2026",
+      "title": "Bitcoin above ___ on December 2?",
+      "v24_k": 357.5,
+      "liq_k": 612.0,
+      "top": [
+        {
+          "q": "48,000",
+          "p": 0.9995
+        },
+        {
+          "q": "50,000",
+          "p": 0.999
+        },
+        {
+          "q": "52,000",
+          "p": 0.998
+        },
+        {
+          "q": "54,000",
+          "p": 0.992
+        },
+        {
+          "q": "56,000",
+          "p": 0.973
+        }
+      ]
+    },
+    {
+      "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+      "title": "US announces end of Iranian blockade by...?",
+      "v24_k": 356.6,
+      "liq_k": 469.0,
+      "top": [
+        {
+          "q": "March 31",
+          "p": 0.415
+        },
+        {
+          "q": "February 28",
+          "p": 0.29
+        },
+        {
+          "q": "January 31",
+          "p": 0.19
+        },
+        {
+          "q": "December 31",
+          "p": 0.077
+        },
+        {
+          "q": "December 15",
+          "p": 0.0255
+        }
+      ]
+    },
+    {
+      "slug": "kim-jong-un-visits-china-by",
+      "title": "Kim Jong Un visits China by...?",
+      "v24_k": 330.8,
+      "liq_k": 41.8,
+      "top": [
+        {
+          "q": "December 15",
+          "p": 0.455
+        },
+        {
+          "q": "January 31, 2027",
+          "p": 0.123
+        },
+        {
+          "q": "December 31",
+          "p": 0.042
+        }
+      ]
+    },
+    {
+      "slug": "republican-presidential-nominee-2028",
+      "title": "Republican Presidential Nominee 2028",
+      "v24_k": 328.0,
+      "liq_k": 32910.3,
+      "top": [
+        {
+          "q": "Robert F. Kennedy Jr.",
+          "p": 0.49
+        },
+        {
+          "q": "J.D. Vance",
+          "p": 0.314
+        },
+        {
+          "q": "Marco Rubio",
+          "p": 0.211
+        },
+        {
+          "q": "Ron DeSantis",
+          "p": 0.1625
+        },
+        {
+          "q": "Tucker Carlson",
+          "p": 0.0385
         }
       ]
     },
     {
       "slug": "b200-average-rental-price-in-december-2026",
       "title": "B200 average rental price in December 2026?",
-      "v24_k": 393.6,
-      "liq_k": 442.2,
+      "v24_k": 319.0,
+      "liq_k": 575.8,
       "top": [
         {
           "q": "Above $6.20",
@@ -804,8 +888,8 @@
     {
       "slug": "will-rsa-2048-be-factored-by",
       "title": "Will the RSA-2048 challenge number be factored by...?",
-      "v24_k": 388.6,
-      "liq_k": 495.5,
+      "v24_k": 310.1,
+      "liq_k": 583.8,
       "top": [
         {
           "q": "December 31, 2028",
@@ -817,7 +901,7 @@
         },
         {
           "q": "March 31, 2027",
-          "p": 0.0565
+          "p": 0.0535
         },
         {
           "q": "December 31, 2026",
@@ -826,242 +910,122 @@
       ]
     },
     {
-      "slug": "highest-grossing-movie-in-2026",
-      "title": "Highest grossing movie in 2026?",
-      "v24_k": 385.8,
-      "liq_k": 3532.0,
+      "slug": "what-price-will-bitcoin-hit-on-december-1-2026",
+      "title": "What price will Bitcoin hit on December 1?",
+      "v24_k": 303.7,
+      "liq_k": 658.1,
       "top": [
         {
-          "q": "Spider-Man: Brand New Day",
-          "p": 0.83
+          "q": "↑ 61,000",
+          "p": 1.0
         },
         {
-          "q": "Avengers: Doomsday",
-          "p": 0.1745
+          "q": "↓ 60,000",
+          "p": 0.9995
         },
         {
-          "q": "Wicked: For Good",
-          "p": 0.0005
+          "q": "↓ 59,000",
+          "p": 0.425
         },
         {
-          "q": "Wuthering Heights",
-          "p": 0.0005
+          "q": "↓ 58,000",
+          "p": 0.072
         },
         {
-          "q": "Scream 7",
-          "p": 0.0005
-        }
-      ]
-    },
-    {
-      "slug": "nba-nyk-chi-2026-12-01",
-      "title": "Knicks vs. Bulls",
-      "v24_k": 375.3,
-      "liq_k": 3116.4,
-      "top": [
-        {
-          "q": "O/U 197.5",
-          "p": 0.925
-        },
-        {
-          "q": "O/U 199.5",
-          "p": 0.905
-        },
-        {
-          "q": "1Q O/U 45.5",
-          "p": 0.89
-        },
-        {
-          "q": "1H O/U 97.5",
-          "p": 0.89
-        },
-        {
-          "q": "1H O/U 99.5",
-          "p": 0.885
-        }
-      ]
-    },
-    {
-      "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-      "title": "US announces end of Iranian blockade by...?",
-      "v24_k": 356.4,
-      "liq_k": 491.7,
-      "top": [
-        {
-          "q": "March 31",
-          "p": 0.395
-        },
-        {
-          "q": "February 28",
-          "p": 0.285
-        },
-        {
-          "q": "January 31",
-          "p": 0.175
-        },
-        {
-          "q": "December 31",
-          "p": 0.0725
-        },
-        {
-          "q": "December 15",
-          "p": 0.0255
-        }
-      ]
-    },
-    {
-      "slug": "h100-average-rental-price-in-december-2026",
-      "title": "H100 average rental price in December 2026?",
-      "v24_k": 353.7,
-      "liq_k": 273.4,
-      "top": [
-        {
-          "q": "Above $2.40",
-          "p": 0.975
-        },
-        {
-          "q": "Above $2.50",
-          "p": 0.955
-        },
-        {
-          "q": "Above $2.60",
-          "p": 0.915
-        },
-        {
-          "q": "Above $2.70",
-          "p": 0.865
-        },
-        {
-          "q": "Above $2.80",
-          "p": 0.785
-        }
-      ]
-    },
-    {
-      "slug": "republican-presidential-nominee-2028",
-      "title": "Republican Presidential Nominee 2028",
-      "v24_k": 331.4,
-      "liq_k": 32535.4,
-      "top": [
-        {
-          "q": "Robert F. Kennedy Jr.",
-          "p": 0.49
-        },
-        {
-          "q": "J.D. Vance",
-          "p": 0.314
-        },
-        {
-          "q": "Marco Rubio",
-          "p": 0.2075
-        },
-        {
-          "q": "Ron DeSantis",
-          "p": 0.1625
-        },
-        {
-          "q": "Tucker Carlson",
-          "p": 0.0385
-        }
-      ]
-    },
-    {
-      "slug": "kim-jong-un-visits-china-by",
-      "title": "Kim Jong Un visits China by...?",
-      "v24_k": 325.1,
-      "liq_k": 43.3,
-      "top": [
-        {
-          "q": "December 15",
-          "p": 0.455
-        },
-        {
-          "q": "January 31, 2027",
-          "p": 0.127
-        },
-        {
-          "q": "December 31",
-          "p": 0.0375
-        }
-      ]
-    },
-    {
-      "slug": "itc-int-gen-2026-12-01",
-      "title": "FC Internazionale Milano vs. Genoa CFC",
-      "v24_k": 315.3,
-      "liq_k": 84.1,
-      "top": [
-        {
-          "q": "Draw (FC Internazionale Milano vs. Genoa CFC)",
-          "p": 0.75
-        },
-        {
-          "q": "FC Internazionale Milano",
-          "p": 0.26
-        },
-        {
-          "q": "Genoa CFC",
+          "q": "↓ 57,000",
           "p": 0.0175
         }
       ]
     },
     {
-      "slug": "bitcoin-above-on-december-2-2026",
-      "title": "Bitcoin above ___ on December 2?",
-      "v24_k": 313.2,
-      "liq_k": 406.7,
+      "slug": "nba-mem-phi-2026-12-01",
+      "title": "Grizzlies vs. 76ers",
+      "v24_k": 285.5,
+      "liq_k": 7398.0,
       "top": [
         {
-          "q": "48,000",
-          "p": 0.9985
+          "q": "1Q O/U 47.5",
+          "p": 0.92
         },
         {
-          "q": "52,000",
-          "p": 0.9985
+          "q": "O/U 202.5",
+          "p": 0.915
         },
         {
-          "q": "50,000",
-          "p": 0.9975
+          "q": "1H O/U 101.5",
+          "p": 0.895
         },
         {
-          "q": "54,000",
-          "p": 0.9945
+          "q": "O/U 204.5",
+          "p": 0.89
         },
         {
-          "q": "56,000",
-          "p": 0.9845
+          "q": "O/U 206.5",
+          "p": 0.87
         }
       ]
     },
     {
-      "slug": "dota2-trolld-oldblo-2026-12-01",
-      "title": "Dota 2: Troll Division vs old blood (BO3) - Esports Pro Circuit  Group B",
-      "v24_k": 308.5,
-      "liq_k": 34.8,
+      "slug": "nba-tor-hou-2026-12-01",
+      "title": "Raptors vs. Rockets",
+      "v24_k": 279.9,
+      "liq_k": 4627.5,
       "top": [
         {
-          "q": "Game 2 Winner",
-          "p": 1.0
+          "q": "1Q O/U 41.5",
+          "p": 0.925
         },
         {
-          "q": "Match Winner",
-          "p": 0.9995
+          "q": "O/U 191.5",
+          "p": 0.92
         },
         {
-          "q": "O/U 2.5 Games",
-          "p": 0.9995
+          "q": "1H O/U 89.5",
+          "p": 0.905
         },
         {
-          "q": "Game 1 Winner",
-          "p": 0.0
+          "q": "O/U 193.5",
+          "p": 0.9
+        },
+        {
+          "q": "1Q O/U 43.5",
+          "p": 0.875
+        }
+      ]
+    },
+    {
+      "slug": "next-prime-minister-of-serbia-20260629223938642",
+      "title": "Next Prime Minister of Serbia?",
+      "v24_k": 275.9,
+      "liq_k": 833.8,
+      "top": [
+        {
+          "q": "Person S",
+          "p": 0.5
+        },
+        {
+          "q": "Person T",
+          "p": 0.5
+        },
+        {
+          "q": "Person U",
+          "p": 0.5
+        },
+        {
+          "q": "Person V",
+          "p": 0.5
+        },
+        {
+          "q": "Person W",
+          "p": 0.5
         }
       ]
     },
     {
       "slug": "democratic-presidential-nominee-2028",
       "title": "Democratic Presidential Nominee 2028",
-      "v24_k": 299.9,
-      "liq_k": 64309.6,
+      "v24_k": 268.4,
+      "liq_k": 64677.2,
       "top": [
         {
           "q": "Jon Ossoff",
@@ -1082,6 +1046,62 @@
         {
           "q": "Pete Buttigieg",
           "p": 0.0565
+        }
+      ]
+    },
+    {
+      "slug": "itc-int-gen-2026-12-01-more-markets",
+      "title": "FC Internazionale Milano vs. Genoa CFC - More Markets",
+      "v24_k": 257.6,
+      "liq_k": 2208.9,
+      "top": [
+        {
+          "q": "O/U 0.5",
+          "p": 0.9995
+        },
+        {
+          "q": "1st Half O/U 0.5",
+          "p": 0.9995
+        },
+        {
+          "q": "FC Internazionale Milano O/U 0.5",
+          "p": 0.9995
+        },
+        {
+          "q": "FC Internazionale Milano 1st Half O/U 0.5",
+          "p": 0.9995
+        },
+        {
+          "q": "FC Internazionale Milano (-1.5)",
+          "p": 0.0005
+        }
+      ]
+    },
+    {
+      "slug": "nba-uta-gsw-2026-12-01",
+      "title": "Jazz vs. Warriors",
+      "v24_k": 253.1,
+      "liq_k": 4286.0,
+      "top": [
+        {
+          "q": "O/U 190.5",
+          "p": 0.93
+        },
+        {
+          "q": "O/U 192.5",
+          "p": 0.925
+        },
+        {
+          "q": "O/U 194.5",
+          "p": 0.905
+        },
+        {
+          "q": "1Q O/U 41.5",
+          "p": 0.9
+        },
+        {
+          "q": "1H O/U 88.5",
+          "p": 0.89
         }
       ]
     }
