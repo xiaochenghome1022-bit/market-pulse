@@ -1,8 +1,9 @@
 name: Hourly Market Pulse
 
 on:
-  schedule:
-    - cron: "5 * * * *"
+  # Disabled after migration to VPS systemd timer (keep workflow_dispatch):
+  # schedule:
+    # - cron: "5 * * * *"
   workflow_dispatch:
 
 permissions:
